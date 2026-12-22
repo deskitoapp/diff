@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Windows: fixed a crash when the analysis engine starts (in the 1.1.0 Windows build the engine could not load). Same features.
+
 ## 1.1.0
 
 - First Windows release: portable x64 build, no installer and no administrator rights needed.
