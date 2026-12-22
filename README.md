@@ -8,6 +8,8 @@ Before & after photo comparison, live camera alignment & visual change spotter.<
 
 <p align="center">
 <a href="#download">Download</a> ·
+<a href="docs/guides/README.md">Guides</a> ·
+<a href="docs/faq.md">FAQ</a> ·
 <a href="#privacy">Privacy</a> ·
 <a href="https://www.deskito.app/en/diff">Website</a> ·
 <a href="https://github.com/deskitoapp">More Deskito apps</a>
@@ -74,6 +76,15 @@ Ghost overlay, outlines, directional arrows, audio beeps and an auto-capture rin
 Yes. Seal any check with a local integrity fingerprint, QR code and countersignature, and export a two-column PDF report or local package.
 
 Part of the Deskito suite (deskito.app): essential, local-first offline apps with no account and no cloud. Free for personal and educational use. Privacy: https://deskito.app/en/privacy/diff
+
+## Guides
+
+- [How to export a sealed Before/After PDF inspection report offline on site](docs/guides/en/export-sealed-before-after-pdf-inspection-report-offline.md)
+- [How to line up and compare before/after photos from the exact same spot on Android](docs/guides/en/line-up-compare-before-after-photos-from-exact.md)
+
+All guides and languages: [docs/guides](docs/guides/README.md) · [FAQ](docs/faq.md)
+
+**Other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
 
 ## Privacy
 
