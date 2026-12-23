@@ -22,7 +22,7 @@
 <a href="https://www.deskito.app/en/diff">Website</a>
 </p>
 
-<p align="center"><img src="assets/windows.png" width="860" alt="Deskito Diff running on Windows 11"></p>
+<p align="center"><img src="assets/windows.png" width="860" alt="Deskito Diff running on Windows"></p>
 
 Deskito Diff compares two photos of the same place and shows what is new, missing, moved or changed. On Android it guides you back to the original viewpoint with a ghost overlay, arrows and parking-sensor beeps, then shoots automatically. Alignment, lighting compensation and change detection run on the device: no account, no internet.
 
